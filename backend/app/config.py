@@ -10,7 +10,13 @@ class Settings(BaseSettings):
 
     # Binance public only (no keys)
     binance_api_base: str = "https://api.binance.com"
+    binance_futures_base: str = "https://fapi.binance.com"
     binance_enabled: bool = True
+
+    # Scanner
+    scanner_max_pairs: int = 200  # cap concurrent analysis for rate limits
+    scanner_cache_ttl_seconds: int = 120
+    scanner_default_interval: str = "1h"
 
     # CORS
     cors_origins: str = "http://localhost:5173,http://localhost:3000,*"
