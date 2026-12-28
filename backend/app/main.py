@@ -17,6 +17,7 @@ from .api.market import router as market_router
 from .api.paper import router as paper_router
 from .api.research import router as research_router
 from .api.signals import router as signals_router
+from .api.scanner import router as scanner_router
 from .config import settings
 from .core.logging import setup_logging
 from .market_data import market_data_service
@@ -93,6 +94,7 @@ app.include_router(agents_router)
 app.include_router(signals_router)
 app.include_router(paper_router)
 app.include_router(research_router)
+app.include_router(scanner_router)
 
 
 @app.websocket("/ws/market")
